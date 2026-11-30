@@ -36,7 +36,7 @@ Local / Remote + LISTENING / ESTABLISHED → 两端地址、端口与 TCP 状态
 
 - [06 · Windows 进程、PID、PPID 与进程树](06-windows-processes-pid-ppid-process-tree.md)：区分进程实例，根据 PPID 寻找父进程。
 - [07 · Windows 进程调查：路径、命令行与运行身份](07-windows-process-investigation-path-commandline-owner.md)：读取 ExecutablePath、CommandLine 和 Owner。
-- [网络基础 03 · 端口、监听与网络连接](../01-network-basics/03-ports-listening-and-network-connections.md)：读懂 netstat -ano、两端 IP:端口、TCP 状态和按 PID 查询进程的方法。
+- 网络基础 03 · 端口、监听与网络连接：读懂 netstat -ano、两端 IP:端口、TCP 状态和按 PID 查询进程的方法。
 - [05 · Windows 事件日志与安全审计](05-windows-event-log-security-audit.md)：区分日志事实与猜测；今天把这个原则应用到进程和网络记录。
 
 今天的新增重点是：

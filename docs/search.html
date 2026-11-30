@@ -12,8 +12,8 @@
 .search-bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 0,rgba(83,200,255,.12),transparent 65%),linear-gradient(rgba(83,200,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(83,200,255,.035) 1px,transparent 1px);background-size:100% 100%,46px 46px,46px 46px}
 </style>
 <link rel="stylesheet" href="search.css?v=1">
-<script src="search-core.js?v=3" defer></script>
-<script src="search.js?v=3" defer></script>
+<script src="search-core.js?v=4" defer></script>
+<script src="search.js?v=4" defer></script>
 <script src="search-shortcuts.js?v=1" defer></script>
 </head>
 <body class="search-page">
@@ -27,7 +27,7 @@
   <p class="search-intro">突然想起一个知识点，就从这里找到它。</p>
   <form class="knowledge-search" id="search-form" role="search">
     <label for="query">想复习哪个知识点？</label>
-    <div class="search-row"><input class="search-input" id="query" name="q" type="search" maxlength="160" placeholder="例如：三次握手、ACL、new / delete" autocomplete="off"><button class="search-button" type="submit">搜索</button></div>
+    <div class="search-row"><input class="search-input" id="query" name="q" type="search" maxlength="160" placeholder="例如：ACL、链表、企业影子网络" autocomplete="off"><button class="search-button" type="submit">搜索</button></div>
     <p class="search-hint">搜索标题和正文 · 多个关键词用空格隔开 · <kbd>Ctrl</kbd> + <kbd>K</kbd> 快速搜索</p>
   </form>
   <p class="search-status"><span id="sync-status" role="status">正在载入笔记…</span><button class="search-retry" id="retry" type="button" hidden>重试</button></p>
@@ -38,7 +38,7 @@
     <h2 id="empty-title">从一个关键词开始</h2>
     <p id="empty-message">可以输入中文概念、英文术语或代码中的名字。</p>
     <div class="search-examples" id="examples">
-      <button type="button" class="search-example">三次握手</button><button type="button" class="search-example">ACL</button><button type="button" class="search-example">new delete</button><button type="button" class="search-example">Kerberos</button><button type="button" class="search-example">链表</button><button type="button" class="search-example">NumPy</button>
+      <button type="button" class="search-example">三次握手</button><button type="button" class="search-example">ACL</button><button type="button" class="search-example">企业影子网络</button><button type="button" class="search-example">进程树</button><button type="button" class="search-example">链表</button><button type="button" class="search-example">NumPy</button>
     </div>
   </div>
   <noscript><p class="search-empty">请启用浏览器的 JavaScript 以使用搜索。也可以通过上方的知识库目录阅读。</p></noscript>

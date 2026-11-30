@@ -178,7 +178,7 @@ top_ → [30 | next] → [20 | next] → [10 | nullptr]
 - `delete p`：销毁 p 指向的对象并释放其空间；p 本身不会自动变成 nullptr。
 - `delete p` 不会沿着 next 自动删除整条链；`Node*` 是普通指针。
 
-详见 [C++ 指针](../cpp/01-pointers-references-const.md) 与 [new / delete](../cpp/03-dynamic-memory-new-delete.md)。
+详见 C++ 指针 与 new / delete。
 
 ## 3.3.2 为什么把表头当栈顶
 

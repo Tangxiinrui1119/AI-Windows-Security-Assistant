@@ -53,16 +53,17 @@ test('Snippets include distant body hits and strip Markdown link URLs', () => {
   assert.ok(result.snippet.includes('悬空指针'));
   assert.ok(!doc.sections[0].text.includes('https://'));
 });
-test('CTF, Windows and project records are classified without changing their URLs', () => {
-  const ctf = 'notes/security/penetration-testing/04-web-security/01-web-security-learning-map.md';
-  const future = 'notes/ctf/web/02-http.md';
+test('Lab topics, Windows notes and projects have distinct search categories', () => {
+  const labTopic = 'notes/extracurricular/zhuyin-range/enterprise-shadow-network/README.md';
   const windows = 'notes/security/penetration-testing/06-windows-host-security/01.md';
   const project = 'project/level1-powershell-startup/README.md';
-  for (const [file, category] of [[ctf, 'ctf'], [future, 'ctf'], [windows, 'windows-host-security'], [project, 'project']]) {
+  for (const [file, category] of [[labTopic, 'zhuyin-range'], [windows, 'windows-host-security'], [project, 'project']]) {
     assert.ok(core.eligible(file));
     const doc = core.parse(file, '# 示例');
     assert.equal(doc.path, file);
     assert.equal(doc.category, category);
+    assert.equal(doc.part, '');
   }
   assert.equal(core.eligible('project/README.md'), false);
+  assert.equal(core.eligible('notes/extracurricular/zhuyin-range/README.md'), false);
 });

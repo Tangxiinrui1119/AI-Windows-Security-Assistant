@@ -1,6 +1,6 @@
-# Part 06 · Windows 主机安全
+# Windows 主机安全
 
-> 🗂️ 当前状态：已有前置学习笔记。这里保存此前学习过的 Windows 主机安全内容；正式课程仍会按 Part 01 → Part 10 的顺序系统推进。
+> 这里收录 Windows 注册表、本地主机权限、认证、事件日志与进程调查的学习笔记。
 
 ## 已有笔记
 
@@ -13,4 +13,4 @@
 - [07 · Windows 进程调查：路径、命令行与运行身份](07-windows-process-investigation-path-commandline-owner.md) —— 原 Day 9
 - [08 · Windows 主机安全：进程与网络行为联合分析](08-windows-process-network-behavior-analysis.md) —— 2026-10-06 衔接补充
 
-[← 返回信息安全学习路线](../README.md)
+[← 返回课外学习](../../../extracurricular/README.md)

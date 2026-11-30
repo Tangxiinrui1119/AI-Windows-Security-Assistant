@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   var core = window.NoteSearch, repo = 'Tangxiinrui1119/AI-Windows-Security-Assistant';
-  var cacheKey = 'ai-windows-notes-search-v3', documents = [], selected = '', allResults = [], syncing = false;
+  var cacheKey = 'ai-windows-notes-search-v4', documents = [], selected = '', allResults = [], syncing = false;
   var input = document.getElementById('query'), results = document.getElementById('results');
   var status = document.getElementById('sync-status'), retry = document.getElementById('retry');
   var cache = null, debounce, isReady = false;
@@ -172,7 +172,7 @@
   (async function () {
     try { var saved = JSON.parse(localStorage.getItem(cacheKey)); if (valid(saved)) use(saved); } catch (_) {}
     try {
-      var seed = await request('search-index.json?v=3', true);
+      var seed = await request('search-index.json?v=4', true);
       if (!valid(seed)) throw new Error('Invalid index');
       if (!cache || seed.generatedAt > cache.generatedAt) use(seed);
     } catch (_) { /* The live repository is the second source if the snapshot is unavailable. */ }

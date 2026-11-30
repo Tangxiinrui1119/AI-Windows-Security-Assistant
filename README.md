@@ -5,7 +5,7 @@
 | 入口 | 内容 |
 | --- | --- |
 | [📚 课内学习](notes/courses/README.md) | 计算机网络、数据结构、信息安全数学基础与其他大学课程 |
-| [💻 课外学习](notes/extracurricular/README.md) | CTF Web、Windows 主机安全、渗透测试、编程与 AI |
+| [💻 课外学习](notes/extracurricular/README.md) | Windows 主机安全、基于烛阴靶场配置的信息安全学习 |
 | [🧪 实验项目](project/README.md) | 竞赛、研究与个人实验项目 |
 
 数据库应用设计大赛的设计文档和实验记录在 [AI-Intranet-Alert-System](https://github.com/Tangxiinrui1119/AI-Intranet-Alert-System) 维护。

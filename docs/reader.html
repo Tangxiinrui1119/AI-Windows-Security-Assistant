@@ -117,7 +117,7 @@ footer a:hover{color:var(--cyan)}
 }
 </style>
 <link rel="stylesheet" href="search.css?v=1">
-<script src="search-core.js?v=3" defer></script>
+<script src="search-core.js?v=4" defer></script>
 <script src="reader-search.js?v=2" defer></script>
 <script src="search-shortcuts.js?v=1" defer></script>
 </head>
@@ -138,7 +138,7 @@ footer a:hover{color:var(--cyan)}
   <form class="knowledge-search search-reader" action="search.html" method="get" role="search">
     <label class="sr-only" for="reader-search">搜索笔记与项目</label>
     <div class="search-row">
-      <input class="search-input" id="reader-search" name="q" type="search" maxlength="160" placeholder="搜索知识点，例如：三次握手、ACL、new / delete" autocomplete="off">
+      <input class="search-input" id="reader-search" name="q" type="search" maxlength="160" placeholder="搜索知识点，例如：ACL、链表、企业影子网络" autocomplete="off">
       <button class="search-button" type="submit">搜索</button>
     </div>
   </form>
@@ -172,6 +172,9 @@ if (!window.marked) {
   var directories = new Map([
     ['notes/courses/README.md', { kind: 'courses', label: '课内学习' }],
     ['notes/extracurricular/README.md', { kind: 'topics', label: '课外学习' }],
+    ['notes/security/penetration-testing/06-windows-host-security/README.md', { kind: 'notes', label: 'Windows 主机安全', parent: 'notes/extracurricular/README.md' }],
+    ['notes/extracurricular/zhuyin-range/README.md', { kind: 'notes', label: '基于烛阴靶场配置的信息安全学习', parent: 'notes/extracurricular/README.md' }],
+    ['notes/extracurricular/zhuyin-range/enterprise-shadow-network/README.md', { kind: 'notes', label: 'Enterprise Shadow Network（企业影子网络）', parent: 'notes/extracurricular/zhuyin-range/README.md' }],
     ['notes/network/README.md', { kind: 'chapters', label: '计算机网络', parent: 'notes/courses/README.md' }]
   ]);
 
@@ -228,7 +231,13 @@ if (!window.marked) {
     var nav = document.createElement('nav');
     nav.setAttribute('aria-label', '当前位置');
     var parents = [['知识库', 'notes/README.md']];
-    if (directory.parent) parents.push([directories.get(directory.parent).label, directory.parent]);
+    var ancestors = [];
+    for (var path = directory.parent; path;) {
+      var parent = directories.get(path);
+      ancestors.unshift([parent.label, path]);
+      path = parent.parent;
+    }
+    parents = parents.concat(ancestors);
     parents.forEach(function (parent) {
       var link = document.createElement('a');
       link.href = 'reader.html?f=' + encodeURIComponent(parent[1]);

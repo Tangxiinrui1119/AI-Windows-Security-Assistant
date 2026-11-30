@@ -5,6 +5,7 @@
   'use strict';
   var labels = { cpp: 'C++', python: 'Python', network: '计算机网络',
     'data-structures': '数据结构', 'security-mathematics': '信息安全数学基础',
+    'discrete-mathematics': '离散数学',
     'windows-host-security': 'Windows 主机安全',
     'zhuyin-range': '基于烛阴靶场配置的信息安全学习', project: '实验项目' };
 

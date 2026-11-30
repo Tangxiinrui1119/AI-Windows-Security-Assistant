@@ -9,8 +9,11 @@
 - [信息安全数学基础](../security-mathematics/README.md)
 
   6 章 · 整数的可除性、同余、原根与近世代数
+- [离散数学](../discrete-mathematics/README.md)
+
+  第 5.3 节及第 6–7 章 · 同态与同构、典型代数系统、格和布尔代数
 - [Python 程序设计](../python/README.md)
 
   9 章 · 从初识 Python 到 NumPy
 
-**待补充** · 离散数学、概率论与数理统计
+**待补充** · 概率论与数理统计

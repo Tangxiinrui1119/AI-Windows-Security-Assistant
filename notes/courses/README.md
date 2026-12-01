@@ -16,4 +16,6 @@
 
   9 章 · 从初识 Python 到 NumPy
 
-**待补充** · 概率论与数理统计
+- [概率论与数理统计](../probability-statistics/README.md)
+
+  7 章 · 从概率基础到参数估计，附假设检验和历年真题复习安排

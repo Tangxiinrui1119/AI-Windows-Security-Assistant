@@ -293,10 +293,25 @@ if (!window.marked) {
       im.src = RAW + resolvePath(baseDir, src);
     });
     document.dispatchEvent(new Event('note-rendered'));
+    if (location.hash && !params.get('q')) {
+      var anchor = document.getElementById(location.hash.slice(1));
+      if (anchor && doc.contains(anchor)) anchor.scrollIntoView({ block: 'start' });
+    }
   }
 
   var params = new URLSearchParams(location.search);
   var file = cleanPath(params.get('f'));
+  var chapterFiveSections = new Map([
+    ['notes/discrete-mathematics/05-01-binary-operations.md', 'section-5-1'],
+    ['notes/discrete-mathematics/05-02-algebraic-systems.md', 'section-5-2'],
+    ['notes/discrete-mathematics/05-03-homomorphisms-and-isomorphisms.md', 'section-5-3']
+  ]);
+  if (chapterFiveSections.has(file)) {
+    var section = chapterFiveSections.get(file);
+    file = 'notes/discrete-mathematics/05-algebraic-systems.md';
+    params.set('f', file);
+    history.replaceState(null, '', '?' + params.toString() + '#' + section);
+  }
   var version = params.get('v') || String(Date.now());
   if (!file) {
     pathEl.textContent = '$ 非法路径 —— 已忽略';

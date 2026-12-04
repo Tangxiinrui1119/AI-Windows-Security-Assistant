@@ -88,4 +88,4 @@
 
 **原卷第 3 页的勘误。** 综合十二（2）的 `a∨(b∧c)≤(a∨b)∧c` 可被二元素链反驳。取 `a=1,b=c=0`，左边为 `1`、右边为 `0`。正确的一般格不等式是 `a∨(b∧c)≤(a∨b)∧(a∨c)`。因为 `b∧c` 同时不超过 `b,c`，对两边各与 `a` 取并再求公共下界即可。与它对偶的分配不等式是 `(a∧b)∨(a∧c)≤a∧(b∨c)`，对应填空 7。
 
-[二元运算](05-01-binary-operations.md) · [子代数](05-02-algebraic-systems.md) · [同态与同构](05-03-homomorphisms-and-isomorphisms.md) · [群、环与域](06-typical-algebraic-systems.md) · [格和布尔代数](07-lattices-and-boolean-algebra.md)
+[二元运算](05-algebraic-systems.md#section-5-1) · [子代数](05-algebraic-systems.md#section-5-2) · [同态与同构](05-algebraic-systems.md#section-5-3) · [群、环与域](06-typical-algebraic-systems.md) · [格和布尔代数](07-lattices-and-boolean-algebra.md)

@@ -2,19 +2,13 @@
 
 依据《离散数学（2）》课程讲义整理。每篇开头有知识地图，正文保留关键定义、定理和代表例题，页码按 PDF 从封面开始计。
 
-1. [第 5.1 节 · 二元运算及其性质](05-01-binary-operations.md)
+1. [第 5 章 · 代数系统的基本概念](05-algebraic-systems.md)
 
-   运算封闭性、交换与结合、分配与吸收、幺元、零元、逆元和消去
-2. [第 5.2 节 · 代数系统](05-02-algebraic-systems.md)
-
-   基集与运算、同类型系统、子代数与指定常数
-3. [第 5.3 节 · 代数系统的同态与同构](05-03-homomorphisms-and-isomorphisms.md)
-
-   保运算、同态像、同态核与同构
-4. [第 6 章 · 几个典型的代数系统](06-typical-algebraic-systems.md)
+   二元运算及其性质、代数系统与子代数、同态与同构
+2. [第 6 章 · 几个典型的代数系统](06-typical-algebraic-systems.md)
 
    半群与群、子群、循环群与置换群、陪集与商群、环与域
-5. [第 7 章 · 格和布尔代数](07-lattices-and-boolean-algebra.md)
+3. [第 7 章 · 格和布尔代数](07-lattices-and-boolean-algebra.md)
 
    哈斯图、格与子格、有界格、模格、分配格、补格与布尔代数
 
